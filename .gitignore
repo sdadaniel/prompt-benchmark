@@ -1,0 +1,24 @@
+output/
+.claude/
+.orchestration/
+.playwright-mcp/
+src/frontend/tsconfig.tsbuildinfo
+src/frontend/test-results/
+src/frontend/playwright-report/
+src/frontend/.next/
+
+*.DS_Store
+test*.json
+src/frontend/package-lock.json
+
+report/
+prompt-result-code/
+docs/prd/
+docs/prompts/
+
+# prompt 결과물
+node_modules/
+*.db
+*.db-shm
+*.db-wal
+package-lock.json
